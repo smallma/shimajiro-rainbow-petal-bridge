@@ -1,37 +1,42 @@
+**繁體中文** · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
 # 巧虎・搶救七彩花大冒險
 
-**[馬上玩花瓣橋](https://shimajiro-rainbow-petal-bridge.vercel.app/)　·　[下載單檔遊戲](https://github.com/smallma/shimajiro-rainbow-petal-bridge/raw/refs/heads/main/flower-adventure/index.html)**
+**七片花瓣，八次跳躍。你能讓巧虎一次過河，連鞋子都不弄濕嗎？**
 
-琪琪的花店裡，花全都垂下了頭。七種顏色散落在急流裡，巧虎得踩亮七片花瓣，再跳到朋友身邊。你能一口氣跳完這八步嗎？
+[**▶ 馬上挑戰花瓣橋**](https://shimajiro-rainbow-petal-bridge.vercel.app/)　·　[下載離線版（1.12 MB）](https://github.com/smallma/shimajiro-rainbow-petal-bridge/raw/refs/heads/main/flower-adventure/index.html)
 
-[![巧虎跳向第二片花瓣，五位夥伴在對岸加油](docs/jump.jpg)](https://shimajiro-rainbow-petal-bridge.vercel.app/)
+[![巧虎跳向第二片花瓣，夥伴在對岸加油](docs/jump.jpg)](https://shimajiro-rainbow-petal-bridge.vercel.app/)
 
-## 第一跳，先試試只用空白鍵
+琪琪的花店裡，最後一株花苗也快枯了。溪面上有七片花瓣，每踩亮一片，就能找回一種顏色。對岸的小花已經開始幫哥哥數了，換你來跳！
 
-巧虎起步時已經對準第一片花瓣。按住 **空白鍵**，看他蹲下，等畫面上方的力度到 **100%** 再放開。落穩後，他會自己轉向下一片。滿力最遠剛好一片，先別急著往前走。
+## 把空白鍵交給下一位
 
-花瓣中央最寬，兩頭最容易踩空。要是被溪水沖回左岸，試試把上方的「中等」切成「簡單」，看著箭頭和綠色落點圈練習。熟悉後再關掉提示，挑戰一次過河。
+第一個人先選「簡單」，看著綠色落點圈試跳。按住 **空白鍵**，等巧虎蹲低、力度到 **100%** 再放開。落穩後，他會自己轉向下一片。換人時切回「中等」，收起箭頭和落點圈，看看誰能先連跳八次、平安上岸。
 
-| 想做什麼 | 電腦 | 手機或平板 |
+| 操作 | 電腦 | 手機或平板 |
 | --- | --- | --- |
-| 蓄力起跳 | 按住空白鍵，放開起跳 | 長按下方跳躍鈕，放開起跳 |
-| 瞄準 | 點花瓣，或輕按 A、D 微調 | 點花瓣，簡單模式也可點「瞄準下一片」 |
-| 微調站位 | W、S 前進或後退 | 在岸上點同一側的地面 |
-| 換個角度看落點 | 拖曳畫面、滾輪縮放 | 拖曳畫面、雙指縮放 |
+| 蓄力跳 | 按住空白鍵，放開起跳 | 長按下方跳躍鈕，放開起跳 |
+| 瞄準花瓣 | 點花瓣，或輕按 A、D 微調 | 點花瓣，簡單模式也可點「瞄準下一片」 |
+| 移動 | W、S 前進或後退 | 在岸上點同一側的地面 |
+| 看清落點 | 拖曳轉鏡頭、滾輪縮放 | 拖曳轉鏡頭、雙指縮放 |
 
 <details>
-<summary>踩亮第七片後，還有最後一跳</summary>
+<summary>七片都亮了，為什麼還要再跳一次？（結局有雷）</summary>
 
-跳上右岸，琪琪、小花、妙妙、桃樂比和呼呼就會圍過來，把巧虎高高拋起。接著點「回琪琪的花店」，看看帶回來的七種顏色。
+第八跳才會落在右岸。琪琪、小花、妙妙、桃樂比和呼呼會圍過來，把巧虎高高拋起！記得點「回琪琪的花店」，看看七種顏色最後去了哪裡。
 
-![夥伴在岸邊接住巧虎，一起慶祝過關](docs/party.jpg)
+![五位夥伴把巧虎拋到半空中](docs/party.jpg)
 
 </details>
 
-## 把花瓣橋帶著走
+**[換你來跳，看看能點亮幾片花瓣](https://shimajiro-rainbow-petal-bridge.vercel.app/)**
 
-下載 [flower-adventure/index.html](flower-adventure/index.html)，用支援 WebGL 的桌面瀏覽器開啟就能離線玩。整個遊戲約 **1.12 MB**，Three.js、角色圖像和程式都在檔案裡。這份下載版加入了過關拋舉動畫，也加快了按住方向鍵時的轉向速度。線上試玩版沿用較早的轉向和結局。
+<details>
+<summary>離線玩與程式設計</summary>
 
-想看看急流和跳躍怎麼做？在檔案裡搜尋 `currentAt` 可以找到水流方向，`platformAt` 會依花瓣輪廓判斷是否站穩，`victoryDance` 負責過關時夥伴接住巧虎的動作。
+用支援 WebGL 的桌面瀏覽器開啟 [flower-adventure/index.html](flower-adventure/index.html) 就能離線玩。Three.js、角色圖像和程式都在這個檔案裡。搜尋 `currentAt` 看水流方向、`platformAt` 看花瓣的落腳判定、`victoryDance` 看夥伴如何接住巧虎。
 
-這是個人製作的非官方同人遊戲。巧虎及相關角色的權利歸原權利人所有。
+</details>
+
+非官方同人遊戲。巧虎及相關角色的權利歸原權利人所有。
